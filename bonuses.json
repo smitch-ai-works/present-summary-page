@@ -1623,6 +1623,38 @@
       "hub_registered": true
     },
     {
+      "id": 79,
+      "slug": "no79-product-site-steps",
+      "status": "scheduled",
+      "source_account": "smitch_ai_works",
+      "source_video_no": 210,
+      "title": "すみっち流　商品サイトを作る実践4ステップ",
+      "description": "商品を1つ決めて、Claude CodeとChatGPTで動きのある商品サイトを作る。4ステップの指示文と作例画像つき。",
+      "image": "assets/preview-ai-v1/no79.jpg",
+      "source_thumbnail_required": false,
+      "comment_prompt": "好きな季節",
+      "category": "AIサイト制作",
+      "lgram_flow_id": 476825,
+      "lgram_flow_name": "【準備】No210_商品サイト作成",
+      "lgram_status": "draft_saved",
+      "accent": "#3f5141",
+      "tags": [
+        "Claude Code",
+        "ChatGPT",
+        "Webサイト制作"
+      ],
+      "publish_at": "2026-12-05T18:00:00+09:00",
+      "source_video": "",
+      "url": "https://smitch-ai-works.github.io/no79-product-site-steps/",
+      "bonus_cover": "assets/bonus-covers/no79.png",
+      "bonus_cover_sha256": "0413fc719f896ef001795d7a4ba145d0b4d2b78ae9ee545e91b8bad5b46f7b14",
+      "explanation_video_required": false,
+      "explanation_video_policy": "none",
+      "published": true,
+      "published_url": "https://smitch-ai-works.github.io/no79-product-site-steps/",
+      "hub_registered": true
+    },
+    {
       "id": 40,
       "slug": "no40-ai-motion-video",
       "title": "AIモーション動画 制作キット",
@@ -1931,38 +1963,6 @@
       "explanation_video_policy": "none",
       "published": true,
       "published_url": "https://smitch-ai-works.github.io/no78-ai-monetize-prompts/",
-      "hub_registered": true
-    },
-    {
-      "id": 79,
-      "slug": "no79-product-site-steps",
-      "status": "draft",
-      "source_account": "smitch_ai_works",
-      "source_video_no": 210,
-      "title": "すみっち流　商品サイトを作る実践4ステップ",
-      "description": "商品を1つ決めて、Claude CodeとChatGPTで動きのある商品サイトを作る。4ステップの指示文と作例画像つき。",
-      "image": "assets/preview-ai-v1/no79.jpg",
-      "source_thumbnail_required": false,
-      "comment_prompt": "好きな季節",
-      "category": "AIサイト制作",
-      "lgram_flow_id": 476825,
-      "lgram_flow_name": "【準備】No210_商品サイト作成",
-      "lgram_status": "draft_saved",
-      "accent": "#3f5141",
-      "tags": [
-        "Claude Code",
-        "ChatGPT",
-        "Webサイト制作"
-      ],
-      "publish_at": null,
-      "source_video": "",
-      "url": "https://smitch-ai-works.github.io/no79-product-site-steps/",
-      "bonus_cover": "assets/bonus-covers/no79.png",
-      "bonus_cover_sha256": "0413fc719f896ef001795d7a4ba145d0b4d2b78ae9ee545e91b8bad5b46f7b14",
-      "explanation_video_required": false,
-      "explanation_video_policy": "none",
-      "published": true,
-      "published_url": "https://smitch-ai-works.github.io/no79-product-site-steps/",
       "hub_registered": true
     }
   ]
