@@ -1996,6 +1996,36 @@
       "published": true,
       "published_url": "https://smitch-ai-works.github.io/no78-ai-monetize-prompts/",
       "hub_registered": true
+    },
+    {
+      "id": 82,
+      "slug": "no82-ai-auto-training",
+      "status": "draft",
+      "source_account": "smitch_ai_works",
+      "source_video_no": 216,
+      "title": "すみっち式 怒った分だけAIが育つ 自動育成マニュアル",
+      "description": "会話履歴から週に1回、ルールとSkillsの更新案を作り、承認した分だけAIに覚えさせる仕組み。AIに丸投げできる指示文とキットつき。",
+      "image": "assets/preview-ai-v1/no82.jpg",
+      "source_thumbnail_required": false,
+      "comment_prompt": "使っているAI",
+      "category": "Claude活用",
+      "accent": "#24407e",
+      "tags": [
+        "Claude Code",
+        "Codex",
+        "Skills",
+        "自動化"
+      ],
+      "publish_at": null,
+      "source_video": "",
+      "url": "https://smitch-ai-works.github.io/no82-ai-auto-training/",
+      "bonus_cover": "assets/bonus-covers/no82.png",
+      "bonus_cover_sha256": "b7bf3d9954081507886d82acf9f81389d32994a27104f2820365e4563cbcec1a",
+      "explanation_video_required": false,
+      "explanation_video_policy": "none",
+      "published": true,
+      "published_url": "https://smitch-ai-works.github.io/no82-ai-auto-training/",
+      "hub_registered": true
     }
   ]
 }
