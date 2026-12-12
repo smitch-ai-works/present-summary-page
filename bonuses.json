@@ -1720,6 +1720,38 @@
       "hub_registered": true
     },
     {
+      "id": 81,
+      "slug": "no81-website-from-reference",
+      "status": "scheduled",
+      "source_account": "smitch_ai_works",
+      "source_video_no": 214,
+      "title": "すみっち式 お手本で作る おしゃれサイト制作マニュアル",
+      "description": "お手本のサイトを選んで、URLをClaude Codeに渡して、自分用に直すまで。カタログサイトの使い方、そのまま貼れる指示文、公開前に直す所をまとめました。",
+      "image": "assets/preview-ai-v1/no81.jpg",
+      "source_thumbnail_required": false,
+      "comment_prompt": "好きな色",
+      "category": "Claude活用",
+      "lgram_flow_id": 487109,
+      "lgram_flow_name": "【準備】No214_お手本でサイト",
+      "lgram_status": "draft_saved",
+      "accent": "#c4623a",
+      "tags": [
+        "Claude Code",
+        "サイト制作",
+        "デザイン"
+      ],
+      "publish_at": "2026-12-12T18:50:00+09:00",
+      "source_video": "",
+      "url": "https://smitch-ai-works.github.io/no81-website-from-reference/",
+      "bonus_cover": "assets/bonus-covers/no81.png",
+      "bonus_cover_sha256": "6f3958330156c22293db24f25837548bb29b1fcd5fb3ad9587649e3e826aeedd",
+      "explanation_video_required": false,
+      "explanation_video_policy": "none",
+      "published": true,
+      "published_url": "https://smitch-ai-works.github.io/no81-website-from-reference/",
+      "hub_registered": true
+    },
+    {
       "id": 40,
       "slug": "no40-ai-motion-video",
       "title": "AIモーション動画 制作キット",
@@ -1963,38 +1995,6 @@
       "explanation_video_policy": "none",
       "published": true,
       "published_url": "https://smitch-ai-works.github.io/no78-ai-monetize-prompts/",
-      "hub_registered": true
-    },
-    {
-      "id": 81,
-      "slug": "no81-website-from-reference",
-      "status": "draft",
-      "source_account": "smitch_ai_works",
-      "source_video_no": 214,
-      "title": "すみっち式 お手本で作る おしゃれサイト制作マニュアル",
-      "description": "お手本のサイトを選んで、URLをClaude Codeに渡して、自分用に直すまで。カタログサイトの使い方、そのまま貼れる指示文、公開前に直す所をまとめました。",
-      "image": "assets/preview-ai-v1/no81.jpg",
-      "source_thumbnail_required": false,
-      "comment_prompt": "好きな色",
-      "category": "Claude活用",
-      "lgram_flow_id": 487109,
-      "lgram_flow_name": "【準備】No214_お手本でサイト",
-      "lgram_status": "draft_saved",
-      "accent": "#c4623a",
-      "tags": [
-        "Claude Code",
-        "サイト制作",
-        "デザイン"
-      ],
-      "publish_at": null,
-      "source_video": "",
-      "url": "https://smitch-ai-works.github.io/no81-website-from-reference/",
-      "bonus_cover": "assets/bonus-covers/no81.png",
-      "bonus_cover_sha256": "6f3958330156c22293db24f25837548bb29b1fcd5fb3ad9587649e3e826aeedd",
-      "explanation_video_required": false,
-      "explanation_video_policy": "none",
-      "published": true,
-      "published_url": "https://smitch-ai-works.github.io/no81-website-from-reference/",
       "hub_registered": true
     }
   ]
