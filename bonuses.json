@@ -2009,6 +2009,9 @@
       "source_thumbnail_required": false,
       "comment_prompt": "使っているAI",
       "category": "Claude活用",
+      "lgram_flow_id": 487306,
+      "lgram_flow_name": "【準備】No216_AI自動育成",
+      "lgram_status": "draft_saved",
       "accent": "#24407e",
       "tags": [
         "Claude Code",
