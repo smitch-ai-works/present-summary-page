@@ -2061,7 +2061,15 @@
       "published_url": "https://smitch-ai-works.github.io/no83-high-ticket-affiliate/",
       "hub_registered": true,
       "lgram_flow_id": 487784,
-      "lgram_flow_name": "【準備】No222_高単価アフィリ"
+      "lgram_flow_name": "【準備】No222_高単価アフィリ",
+      "extra_videos": [
+        {
+          "source_video_no": 223,
+          "comment_prompt": "好きな魚",
+          "lgram_flow_id": 487895,
+          "lgram_flow_name": "【準備】No223_高単価アフィリ"
+        }
+      ]
     },
     {
       "id": 84,

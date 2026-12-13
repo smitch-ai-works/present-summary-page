@@ -349,6 +349,7 @@
   function ids(b) {
     const out = [`<span class="id">管理#${esc(adminNo(b))}</span>`];
     if (b.source_video_no) out.push(`<span class="id">台本No${esc(b.source_video_no)}</span>`);
+    for (const v of extraVideos(b)) out.push(`<span class="id">台本No${esc(v.source_video_no)}も</span>`);
     if (b.category) out.push(`<span class="id">${esc(b.category)}</span>`);
     return `<div class="ids">${out.join("")}</div>`;
   }
@@ -362,12 +363,21 @@
     </a>`;
   }
 
-  function lgramLink(b) {
-    const id = String(b.lgram_flow_id || "");
+  // 同じ特典を別の動画でも配るとき、その動画（台本No・エルグラム）を extra_videos に足す
+  const extraVideos = b => Array.isArray(b.extra_videos) ? b.extra_videos.filter(v => v && v.source_video_no) : [];
+
+  function flowLink(id, name) {
+    id = String(id || "");
     if (!/^\d+$/.test(id)) return "";
-    const name = b.lgram_flow_name || `自動応答 ${id}`;
+    return `<a href="https://go.lgram.jp/instagram/auto-reply/new/${id}" target="_blank" rel="noopener noreferrer">${esc(name || `自動応答 ${id}`)} ↗</a>`;
+  }
+
+  function lgramLink(b) {
+    const links = [flowLink(b.lgram_flow_id, b.lgram_flow_name),
+      ...extraVideos(b).map(v => flowLink(v.lgram_flow_id, v.lgram_flow_name))].filter(Boolean);
+    if (!links.length) return "";
     return `<div class="lgram-ref"><span>対応するエルグラム</span>
-      <a href="https://go.lgram.jp/instagram/auto-reply/new/${id}" target="_blank" rel="noopener noreferrer">${esc(name)} ↗</a>
+      ${links.join("\n      ")}
     </div>`;
   }
 
@@ -474,7 +484,10 @@
       const m = w.match(/^(管理|台本|特典)?(?:no|#|\.)*(\d+)$/);
       if (!m) return text.includes(w);
       const kind = m[1] || (/^(no)/.test(w) ? "台本" : /^#/.test(w) ? "管理" : null);
-      return kind ? nums[kind] === Number(m[2]) : Object.values(nums).includes(Number(m[2]));
+      const n = Number(m[2]);
+      const videoNos = [nums["台本"], ...extraVideos(b).map(v => Number(v.source_video_no))];
+      if (kind === "台本") return videoNos.includes(n);
+      return kind ? nums[kind] === n : Object.values(nums).includes(n) || videoNos.includes(n);
     });
   }
 
