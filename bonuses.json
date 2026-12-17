@@ -2116,7 +2116,7 @@
       "source_thumbnail_required": false,
       "comment_prompt": "好きなお刺身",
       "category": "AI活用",
-      "lgram_status": "not_set",
+      "lgram_status": "draft_saved",
       "accent": "#2a4a8a",
       "tags": [
         "Muse",
@@ -2133,7 +2133,9 @@
       "explanation_video_policy": "none",
       "published": true,
       "published_url": "https://smitch-ai-works.github.io/no85-muse-ai-commander/",
-      "hub_registered": true
+      "hub_registered": true,
+      "lgram_flow_id": 490076,
+      "lgram_flow_name": "【準備】No229_Muse司令塔"
     },
     {
       "id": 86,
@@ -2147,7 +2149,7 @@
       "source_thumbnail_required": false,
       "comment_prompt": "好きな飲み物",
       "category": "AI副業",
-      "lgram_status": "not_set",
+      "lgram_status": "draft_saved",
       "accent": "#8a6a1f",
       "tags": [
         "Muse",
@@ -2163,7 +2165,9 @@
       "explanation_video_policy": "none",
       "published": true,
       "published_url": "https://smitch-ai-works.github.io/no86-muse-threads-rakuten/",
-      "hub_registered": true
+      "hub_registered": true,
+      "lgram_flow_id": 490079,
+      "lgram_flow_name": "【準備】No230_Threads楽天"
     }
   ]
 }
