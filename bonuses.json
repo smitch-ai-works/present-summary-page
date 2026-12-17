@@ -2103,6 +2103,67 @@
           "lgram_flow_name": "【準備】No223_高単価アフィリ"
         }
       ]
+    },
+    {
+      "id": 85,
+      "slug": "no85-muse-ai-commander",
+      "status": "draft",
+      "source_account": "smitch_ai_works",
+      "source_video_no": 229,
+      "title": "すみっち式 Museひとつで3つのAIを動かす 司令塔化手順書",
+      "description": "Museを司令塔にして、設計はClaude、ネタ出しはGrok、画像はChatGPTに振り分ける5ステップです。Museに送る文はそのままコピペできます。",
+      "image": "assets/preview-ai-v1/no85.jpg",
+      "source_thumbnail_required": false,
+      "comment_prompt": "好きなお刺身",
+      "category": "AI活用",
+      "lgram_status": "not_set",
+      "accent": "#2a4a8a",
+      "tags": [
+        "Muse",
+        "ChatGPT",
+        "Claude",
+        "Grok"
+      ],
+      "publish_at": null,
+      "source_video": "",
+      "url": "https://smitch-ai-works.github.io/no85-muse-ai-commander/",
+      "bonus_cover": "assets/bonus-covers/no85.png",
+      "bonus_cover_sha256": "6c0f1bd64e609ff693bf3a84773d8f5a0befd0fd6e62f9a24f4ff00d18ed7956",
+      "explanation_video_required": false,
+      "explanation_video_policy": "none",
+      "published": true,
+      "published_url": "https://smitch-ai-works.github.io/no85-muse-ai-commander/",
+      "hub_registered": true
+    },
+    {
+      "id": 86,
+      "slug": "no86-muse-threads-rakuten",
+      "status": "draft",
+      "source_account": "smitch_ai_works",
+      "source_video_no": 230,
+      "title": "すみっち式 Museに10分で10本書かせる Threads楽天アフィ ロードマップ",
+      "description": "締め切りのある商品探し→伸びる型で10本→チェックして朝に予約→売れた理由の分析まで。Museに送る文をそのままコピペできます。",
+      "image": "assets/preview-ai-v1/no86.jpg",
+      "source_thumbnail_required": false,
+      "comment_prompt": "好きな飲み物",
+      "category": "AI副業",
+      "lgram_status": "not_set",
+      "accent": "#8a6a1f",
+      "tags": [
+        "Muse",
+        "Threads",
+        "楽天アフィリエイト"
+      ],
+      "publish_at": null,
+      "source_video": "",
+      "url": "https://smitch-ai-works.github.io/no86-muse-threads-rakuten/",
+      "bonus_cover": "assets/bonus-covers/no86.png",
+      "bonus_cover_sha256": "a0f7f71be9675f82895cc2008c6538fd37bee41dac2642dd134a0c3067ef4c9a",
+      "explanation_video_required": false,
+      "explanation_video_policy": "none",
+      "published": true,
+      "published_url": "https://smitch-ai-works.github.io/no86-muse-threads-rakuten/",
+      "hub_registered": true
     }
   ]
 }
