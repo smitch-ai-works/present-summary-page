@@ -1818,6 +1818,47 @@
       "lgram_flow_name": "【準備】No227_AIチーム"
     },
     {
+      "id": 83,
+      "slug": "no83-high-ticket-affiliate",
+      "status": "live",
+      "source_account": "smitch_ai_works",
+      "source_video_no": 222,
+      "title": "すみっち式 1000個売らなくていい 高単価アフィリの選び方マニュアル",
+      "description": "1件いくら入るかで案件を選ぶ方法です。月10万円に必要な件数の計算と、案件ページをAIに読ませる文つき。",
+      "image": "assets/preview-ai-v1/no83.jpg",
+      "source_thumbnail_required": false,
+      "comment_prompt": "好きな数字",
+      "category": "AI副業",
+      "lgram_status": "draft_saved",
+      "accent": "#8a6a1f",
+      "tags": [
+        "アフィリエイト",
+        "案件選び",
+        "ChatGPT",
+        "Claude"
+      ],
+      "publish_at": "2026-12-18T19:05:43+09:00",
+      "source_video": "",
+      "url": "https://smitch-ai-works.github.io/no83-high-ticket-affiliate/",
+      "bonus_cover": "assets/bonus-covers/no83.png",
+      "bonus_cover_sha256": "70687fe8fc0b36ec970a2a001df895f71c2dd788795b2ecd3d72e5a53e3fc95e",
+      "explanation_video_required": false,
+      "explanation_video_policy": "none",
+      "published": true,
+      "published_url": "https://smitch-ai-works.github.io/no83-high-ticket-affiliate/",
+      "hub_registered": true,
+      "lgram_flow_id": 487784,
+      "lgram_flow_name": "【準備】No222_高単価アフィリ",
+      "extra_videos": [
+        {
+          "source_video_no": 223,
+          "comment_prompt": "好きな魚",
+          "lgram_flow_id": 487895,
+          "lgram_flow_name": "【準備】No223_高単価アフィリ"
+        }
+      ]
+    },
+    {
       "id": 40,
       "slug": "no40-ai-motion-video",
       "title": "AIモーション動画 制作キット",
@@ -2062,47 +2103,6 @@
       "published": true,
       "published_url": "https://smitch-ai-works.github.io/no78-ai-monetize-prompts/",
       "hub_registered": true
-    },
-    {
-      "id": 83,
-      "slug": "no83-high-ticket-affiliate",
-      "status": "draft",
-      "source_account": "smitch_ai_works",
-      "source_video_no": 222,
-      "title": "すみっち式 1000個売らなくていい 高単価アフィリの選び方マニュアル",
-      "description": "1件いくら入るかで案件を選ぶ方法です。月10万円に必要な件数の計算と、案件ページをAIに読ませる文つき。",
-      "image": "assets/preview-ai-v1/no83.jpg",
-      "source_thumbnail_required": false,
-      "comment_prompt": "好きな数字",
-      "category": "AI副業",
-      "lgram_status": "draft_saved",
-      "accent": "#8a6a1f",
-      "tags": [
-        "アフィリエイト",
-        "案件選び",
-        "ChatGPT",
-        "Claude"
-      ],
-      "publish_at": null,
-      "source_video": "",
-      "url": "https://smitch-ai-works.github.io/no83-high-ticket-affiliate/",
-      "bonus_cover": "assets/bonus-covers/no83.png",
-      "bonus_cover_sha256": "70687fe8fc0b36ec970a2a001df895f71c2dd788795b2ecd3d72e5a53e3fc95e",
-      "explanation_video_required": false,
-      "explanation_video_policy": "none",
-      "published": true,
-      "published_url": "https://smitch-ai-works.github.io/no83-high-ticket-affiliate/",
-      "hub_registered": true,
-      "lgram_flow_id": 487784,
-      "lgram_flow_name": "【準備】No222_高単価アフィリ",
-      "extra_videos": [
-        {
-          "source_video_no": 223,
-          "comment_prompt": "好きな魚",
-          "lgram_flow_id": 487895,
-          "lgram_flow_name": "【準備】No223_高単価アフィリ"
-        }
-      ]
     },
     {
       "id": 85,
