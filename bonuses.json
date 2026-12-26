@@ -2168,6 +2168,66 @@
       "hub_registered": true,
       "lgram_flow_id": 490079,
       "lgram_flow_name": "【準備】No230_Threads楽天"
+    },
+    {
+      "id": 87,
+      "slug": "no87-muse-video-2",
+      "status": "draft",
+      "source_account": "smitch_ai_works",
+      "source_video_no": 235,
+      "title": "すみっち式 スマホ1台で動画が完成する Muse Video 2 マニュアル",
+      "description": "文章を1回送るだけで、映像も声も音も入った縦動画が完成。Museに送る文章をそのままコピペできます。",
+      "image": "assets/preview-ai-v1/no87.jpg",
+      "source_thumbnail_required": false,
+      "comment_prompt": "好きなSNS",
+      "category": "AI動画制作",
+      "lgram_status": "not_set",
+      "accent": "#1259d6",
+      "tags": [
+        "Muse",
+        "AI動画",
+        "スマホ"
+      ],
+      "publish_at": null,
+      "source_video": "",
+      "url": "https://smitch-ai-works.github.io/no87-muse-video-2/",
+      "bonus_cover": "assets/bonus-covers/no87.png",
+      "bonus_cover_sha256": "43e03ceb2ee3c7ea48a8ffb0cd6fdc67443abd84ebea8833c0b24496718c33be",
+      "explanation_video_required": false,
+      "explanation_video_policy": "none",
+      "published": true,
+      "published_url": "https://smitch-ai-works.github.io/no87-muse-video-2/",
+      "hub_registered": true
+    },
+    {
+      "id": 88,
+      "slug": "no88-antigravity-video",
+      "status": "draft",
+      "source_account": "smitch_ai_works",
+      "source_video_no": 236,
+      "title": "すみっち式 AIと話すだけで広告動画が完成する Google Antigravity マニュアル",
+      "description": "3つのフォルダを用意して、バズ動画を覚えさせ、「動画を作って」と送るだけ。送る文章をぜんぶコピペできます。",
+      "image": "assets/preview-ai-v1/no88.jpg",
+      "source_thumbnail_required": false,
+      "comment_prompt": "好きなおやつ",
+      "category": "AI動画制作",
+      "lgram_status": "not_set",
+      "accent": "#24407e",
+      "tags": [
+        "Google Antigravity",
+        "AI動画",
+        "広告動画"
+      ],
+      "publish_at": null,
+      "source_video": "",
+      "url": "https://smitch-ai-works.github.io/no88-antigravity-video/",
+      "bonus_cover": "assets/bonus-covers/no88.png",
+      "bonus_cover_sha256": "e2dfb2e0a50cf2f2f000c0ae966add43c18c52941606695e1893e48f70806ba5",
+      "explanation_video_required": false,
+      "explanation_video_policy": "none",
+      "published": true,
+      "published_url": "https://smitch-ai-works.github.io/no88-antigravity-video/",
+      "hub_registered": true
     }
   ]
 }
