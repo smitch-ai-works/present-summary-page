@@ -2294,6 +2294,36 @@
       "published": true,
       "published_url": "https://smitch-ai-works.github.io/no90-claude-3d-map-video/",
       "hub_registered": true
+    },
+    {
+      "id": 91,
+      "slug": "no91-astra-video-editing",
+      "status": "draft",
+      "source_account": "smitch_ai_works",
+      "source_video_no": 239,
+      "title": "すみっち式 編集未経験から始める Astra丸投げ動画編集マニュアル",
+      "description": "撮りっぱなしの動画をGPT-6.3 Astraに渡して、編集を丸ごと任せる方法。送る文も、仕事にする順番も、そのままコピペできます。",
+      "image": "assets/preview-ai-v1/no91.jpg",
+      "source_thumbnail_required": false,
+      "comment_prompt": "好きな果物",
+      "category": "AI動画制作",
+      "lgram_status": "not_set",
+      "accent": "#0b1a3a",
+      "tags": [
+        "ChatGPT",
+        "動画編集",
+        "AI副業"
+      ],
+      "publish_at": null,
+      "source_video": "",
+      "url": "https://smitch-ai-works.github.io/no91-astra-video-editing/",
+      "bonus_cover": "assets/bonus-covers/no91.png",
+      "bonus_cover_sha256": "ffc62afb9312dcd22fb144a4a9168bc1f17c2c4824937740eaa8aa2a3aa9c5cb",
+      "explanation_video_required": false,
+      "explanation_video_policy": "none",
+      "published": true,
+      "published_url": "https://smitch-ai-works.github.io/no91-astra-video-editing/",
+      "hub_registered": true
     }
   ]
 }
