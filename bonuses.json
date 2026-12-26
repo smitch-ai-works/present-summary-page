@@ -2228,6 +2228,36 @@
       "published": true,
       "published_url": "https://smitch-ai-works.github.io/no88-antigravity-video/",
       "hub_registered": true
+    },
+    {
+      "id": 89,
+      "slug": "no89-mac-remote-sidejob",
+      "status": "draft",
+      "source_account": "smitch_ai_works",
+      "source_video_no": 240,
+      "title": "すみっち式 スマホ1台で副業が回る Mac遠隔マニュアル",
+      "description": "SillとTailscaleの設定から、Threads・動画編集・紹介ページをAIに頼む文まで、そのままコピペできます。",
+      "image": "assets/preview-ai-v1/no89.jpg",
+      "source_thumbnail_required": false,
+      "comment_prompt": "好きな飲み物",
+      "category": "AI副業",
+      "lgram_status": "not_set",
+      "accent": "#1c2340",
+      "tags": [
+        "Claude Code",
+        "スマホ",
+        "AI副業"
+      ],
+      "publish_at": null,
+      "source_video": "",
+      "url": "https://smitch-ai-works.github.io/no89-mac-remote-sidejob/",
+      "bonus_cover": "assets/bonus-covers/no89.png",
+      "bonus_cover_sha256": "55f42595b5a098b9040eba5f3641a5e605497bca3a41658b3afe9d9c1f5e2891",
+      "explanation_video_required": false,
+      "explanation_video_policy": "none",
+      "published": true,
+      "published_url": "https://smitch-ai-works.github.io/no89-mac-remote-sidejob/",
+      "hub_registered": true
     }
   ]
 }
