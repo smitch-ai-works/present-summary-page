@@ -2181,7 +2181,7 @@
       "source_thumbnail_required": false,
       "comment_prompt": "好きなSNS",
       "category": "AI動画制作",
-      "lgram_status": "not_set",
+      "lgram_status": "draft_saved",
       "accent": "#1259d6",
       "tags": [
         "Muse",
@@ -2197,7 +2197,9 @@
       "explanation_video_policy": "none",
       "published": true,
       "published_url": "https://smitch-ai-works.github.io/no87-muse-video-2/",
-      "hub_registered": true
+      "hub_registered": true,
+      "lgram_flow_id": 495983,
+      "lgram_flow_name": "【準備】No235_MuseVideo2"
     },
     {
       "id": 88,
@@ -2211,7 +2213,7 @@
       "source_thumbnail_required": false,
       "comment_prompt": "好きなおやつ",
       "category": "AI動画制作",
-      "lgram_status": "not_set",
+      "lgram_status": "draft_saved",
       "accent": "#24407e",
       "tags": [
         "Google Antigravity",
@@ -2227,7 +2229,9 @@
       "explanation_video_policy": "none",
       "published": true,
       "published_url": "https://smitch-ai-works.github.io/no88-antigravity-video/",
-      "hub_registered": true
+      "hub_registered": true,
+      "lgram_flow_id": 495987,
+      "lgram_flow_name": "【準備】No236Antigravity"
     },
     {
       "id": 89,
