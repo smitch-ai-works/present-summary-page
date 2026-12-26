@@ -2264,6 +2264,36 @@
       "hub_registered": true,
       "lgram_flow_id": 495971,
       "lgram_flow_name": "【準備】No240_Mac遠隔"
+    },
+    {
+      "id": 90,
+      "slug": "no90-claude-3d-map-video",
+      "status": "draft",
+      "source_account": "smitch_ai_works",
+      "source_video_no": 231,
+      "title": "すみっち式 AIに頼むだけで3D地図動画が完成する Claude Code マニュアル",
+      "description": "Claude Codeに文章を送って、3D地図の動画を作る3ステップ。送る文章はぜんぶコピペできます。",
+      "image": "assets/preview-ai-v1/no90.jpg",
+      "source_thumbnail_required": false,
+      "comment_prompt": "好きな国",
+      "category": "AI動画制作",
+      "lgram_status": "not_set",
+      "accent": "#101a3a",
+      "tags": [
+        "Claude Code",
+        "AI動画",
+        "3D地図"
+      ],
+      "publish_at": null,
+      "source_video": "",
+      "url": "https://smitch-ai-works.github.io/no90-claude-3d-map-video/",
+      "bonus_cover": "assets/bonus-covers/no90.png",
+      "bonus_cover_sha256": "f12ac028ec727bc6ae7b861ca3dcd3d4df04fde2e1c9e3c8fbd596695d4f86aa",
+      "explanation_video_required": false,
+      "explanation_video_policy": "none",
+      "published": true,
+      "published_url": "https://smitch-ai-works.github.io/no90-claude-3d-map-video/",
+      "hub_registered": true
     }
   ]
 }
