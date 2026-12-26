@@ -2356,6 +2356,36 @@
       "published": true,
       "published_url": "https://smitch-ai-works.github.io/no93-moshimo-3d/",
       "hub_registered": true
+    },
+    {
+      "id": 92,
+      "slug": "no92-ai-note-taiken",
+      "status": "draft",
+      "source_account": "smitch_ai_works",
+      "source_video_no": 237,
+      "title": "すみっち式 自分の体験が売れる記事に変わる AI×note マニュアル",
+      "description": "AIに質問してもらって、自分の体験をnoteの記事にする手順。買わない理由の聞き方から売り方まで、送る文章はぜんぶコピペできます。",
+      "image": "assets/preview-ai-v1/no92.jpg",
+      "source_thumbnail_required": false,
+      "comment_prompt": "好きなカップ麺",
+      "category": "AI副業",
+      "lgram_status": "not_set",
+      "accent": "#3a2614",
+      "tags": [
+        "ChatGPT",
+        "note",
+        "AI副業"
+      ],
+      "publish_at": null,
+      "source_video": "",
+      "url": "https://smitch-ai-works.github.io/no92-ai-note-taiken/",
+      "bonus_cover": "assets/bonus-covers/no92.png",
+      "bonus_cover_sha256": "87889ca33286797eae0caa47aa1cb98c6325ec3f1502a1257511522dad4bf134",
+      "explanation_video_required": false,
+      "explanation_video_policy": "none",
+      "published": true,
+      "published_url": "https://smitch-ai-works.github.io/no92-ai-note-taiken/",
+      "hub_registered": true
     }
   ]
 }
